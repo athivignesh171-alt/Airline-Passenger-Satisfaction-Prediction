@@ -1,0 +1,75 @@
+# Airline Passenger Satisfaction Prediction
+
+## Project Overview
+This project uses Machine Learning to predict airline passenger satisfaction based on passenger details, flight information, and service ratings.
+
+The goal is to identify whether a passenger is satisfied or neutral/dissatisfied with their airline experience.
+
+## Dataset
+- Dataset: Airline Passenger Satisfaction
+- Source: Kaggle
+- Target variable: `satisfaction`
+- Total records: 103,904 (original training dataset)
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Joblib
+- Jupyter Notebook
+
+## Project Workflow
+1. Data Loading
+2. Data Cleaning
+3. Exploratory Data Analysis (EDA)
+4. Handling Missing Values
+5. Categorical Data Encoding
+6. Train-Test Split
+7. Model Training
+8. Model Evaluation
+9. Feature Importance
+10. Model Saving
+11. Passenger Satisfaction Prediction
+
+## Machine Learning Algorithms
+- Logistic Regression
+- Decision Tree Classifier
+- Random Forest Classifier
+
+## Model Performance
+
+| Model | Accuracy |
+|---|---:|
+| Logistic Regression | To be added |
+| Decision Tree | 94.22% |
+| Random Forest | 95.85% |
+
+Random Forest achieved the best accuracy of approximately 95.85%.
+
+## Prediction Output
+The model predicts:
+- 0: Neutral or dissatisfied
+- 1: Satisfied
+
+## Project Structure
+
+```text
+Airline-Passenger-Satisfaction-Prediction/
+├── data/
+│   └── train.csv
+├── notebooks/
+│   └── airline_satisfaction.ipynb
+├── models/
+│   ├── airline_satisfaction_model.pkl
+│   └── model_columns.pkl
+├── README.md
+└── requirements.txt
+```
+
+## Conclusion
+This project demonstrates how Machine Learning can be used to analyze airline passenger feedback and predict customer satisfaction.
+
+The Random Forest model achieved approximately 95.85% accuracy on the test dataset.
